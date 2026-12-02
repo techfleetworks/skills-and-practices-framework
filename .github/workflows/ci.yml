@@ -1,8 +1,14 @@
 name: CI
 
 # Quality gate for every push and PR to main. No secrets needed: it validates and rebuilds
-# from the data already committed, so a broken reference, a stale contract, or a failing test
-# blocks the merge. Actions are pinned to commit SHAs (supply-chain hardening).
+# from the data ALREADY COMMITTED, so its verdict depends only on this repo's contents — the
+# same commit gives the same result today or next month. A broken reference, a stale contract,
+# or a failing test blocks the merge.
+#
+# Dependency vulnerability scanning is deliberately NOT here: `npm audit` reads a live advisory
+# database whose result changes with time, not with the code, so it would flakily block unrelated
+# PRs. It runs on a schedule in .github/workflows/security-audit.yml instead (see docs/adr).
+# Actions are pinned to commit SHAs (supply-chain hardening).
 
 on:
   push:
@@ -55,7 +61,3 @@ jobs:
       - name: Test with coverage gate
         working-directory: library
         run: npm run test:coverage
-
-      - name: Dependency audit (high severity blocks)
-        working-directory: library
-        run: npm audit --audit-level=high

@@ -1,0 +1,39 @@
+name: Security audit
+
+# Dependency vulnerability scanning for library/. Deliberately NOT part of the per-PR quality
+# gate (.github/workflows/ci.yml): `npm audit` queries a LIVE advisory database, so its result
+# changes with time rather than with the code — a newly published advisory would flakily block
+# pull requests that change nothing about dependencies. Running it on a schedule keeps the scan
+# continuous and fail-closed (a high/critical advisory fails the run) while making it
+# structurally impossible for an advisory to block an unrelated PR. See docs/adr.
+# Actions are pinned to commit SHAs (supply-chain hardening).
+
+on:
+  schedule:
+    - cron: '17 6 * * *'   # daily at 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  dependency-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: library/package-lock.json
+
+      - name: Install library dependencies
+        working-directory: library
+        run: npm ci
+
+      - name: Dependency audit (high severity fails closed)
+        working-directory: library
+        run: npm audit --audit-level=high
