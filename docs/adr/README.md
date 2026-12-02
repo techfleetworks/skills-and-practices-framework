@@ -13,6 +13,7 @@ a decision that changes is marked **Superseded** and linked to its replacement.
 | [ADR-002](ADR-002-library-first-service-later.md) | Library first, hosted service later | Accepted |
 | [ADR-003](ADR-003-api-versioning.md) | API and data versioning strategy | Accepted |
 | [ADR-004](ADR-004-data-classification.md) | Data classification: public, non-personal | Accepted |
+| [ADR-005](ADR-005-deterministic-ci-gate.md) | Deterministic per-PR gate; scheduled dependency audit | Accepted |
 
 See also the [non-functional requirements](../non-functional-requirements.md) and the
 [engineering-standards conformance report](../engineering-standards-conformance.md).
