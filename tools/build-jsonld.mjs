@@ -61,7 +61,7 @@ function iri(name, isPrimary) {
 const files = readdirSync(SRC).filter(f => f.endsWith(".json"));
 // fixed context terms; our field names are added below
 const context = {
-  spf: "https://techfleetworks.github.io/skills-and-practices-framework/ns#",
+  spf: "https://techfleetworks.github.io/skills-and-practices-ontology/ns#",
   schema: "https://schema.org/",
   skos: "http://www.w3.org/2004/02/skos/core#",
   id: "@id",
