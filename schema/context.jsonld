@@ -1,6 +1,6 @@
 {
   "@context": {
-    "spf": "https://techfleetworks.github.io/skills-and-practices-framework/ns#",
+    "spf": "https://techfleetworks.github.io/skills-and-practices-ontology/ns#",
     "schema": "https://schema.org/",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "id": "@id",
