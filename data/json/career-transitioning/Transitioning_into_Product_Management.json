@@ -799,6 +799,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -975,6 +1011,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -1057,42 +1109,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for product vision, strategy, priorities, and the roadmap, and you are accountable across the whole delivery, from requirements and design through QA and launch. Academia gave you deep analysis, the ability to frame big questions, and strong writing, which help you shape vision and reason about a market. Research Analysis and Problem-Solving transfer. What is new is the business and go-to-market side, product-market fit, positioning, and pricing, plus the agile machinery for steering delivery, worked in Notion, Trello, and FigJam.",
@@ -3451,6 +3467,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -3627,6 +3679,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -3709,42 +3777,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery from requirements to launch. Accounting gave you business sense, rigor, and comfort weighing value against cost, all central to product decisions. Business Acumen and Logical Thinking transfer. What is new is the customer and go-to-market side, product-market fit, positioning, and vision, plus steering an agile delivery rather than closing books, worked in Notion, Trello, and FigJam.",
@@ -6095,6 +6127,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -6271,6 +6339,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -6353,42 +6437,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Running agricultural operations built your planning, prioritization, and systems thinking, which map onto steering a product and its roadmap. Project Management and Systems Thinking transfer. What is new is the customer and market side, product-market fit, go-to-market, and positioning, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -8735,6 +8783,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -8911,6 +8995,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -8993,42 +9093,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "This role fits a business background closely. You are responsible for product vision, strategy, go-to-market, priorities, and the roadmap, and you are accountable across delivery from requirements to launch. Business Acumen, Strategic Thinking, Stakeholder Management, and Buy-in Generation transfer directly, since product management is largely deciding what wins and aligning people behind it. What is new is the product and agile craft, vision boards, backlogs, product-market fit, and steering an iterative delivery, worked in Notion, Trello, and FigJam.",
@@ -11379,6 +11443,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -11555,6 +11655,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -11637,42 +11753,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Construction taught you to plan complex work, manage stakeholders, and see a build through, which map onto steering a product and its delivery. Project Management and Stakeholder Management transfer. What is new is the customer and market side, product-market fit, go-to-market, and vision, plus the fast, iterative agile rhythm worked in Notion, Trello, and FigJam.",
@@ -14015,6 +14095,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -14191,6 +14307,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -14273,42 +14405,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. A creative background gives you a strong sense of vision and an ability to present and sell an idea, both useful in shaping and rallying a product direction. Design Thinking and Presentation transfer. The bigger change is the business and analytical craft, product-market fit, positioning, and prioritization, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -16659,6 +16755,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -16835,6 +16967,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -16917,42 +17065,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "This role draws heavily on a finance background. You are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Finance gave you analysis, a read on markets, and comfort weighing value against cost, all central to product bets. Product-Market Fit, Strategic Thinking, and Business Acumen transfer. What is new is the customer and go-to-market craft, positioning and vision, plus steering an agile delivery, worked in Notion, Trello, and FigJam.",
@@ -19311,6 +19423,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -19487,6 +19635,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -19569,42 +19733,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Public sector work taught you to align many stakeholders, manage process, and weigh competing priorities, all useful in steering a product. Process Management and Stakeholder Management transfer. What is new is the customer and market side, product-market fit, go-to-market, and vision, plus the fast agile rhythm worked in Notion, Trello, and FigJam.",
@@ -21947,6 +22075,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -22123,6 +22287,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -22205,42 +22385,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Hospitality gave you Customer Experience Strategy and a sharp read on what people need, both of which ground product decisions in real value. Customer Experience Strategy and Problem-Solving transfer. What is new is the business and analytical craft, product-market fit, positioning, and prioritization, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -24571,6 +24715,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -24747,6 +24927,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -24829,42 +25025,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery, including the design you know well. Industrial design gave you a strong user focus and a feel for how a product should work, which ground product vision. Design Thinking and Problem-Solving transfer. What is new is the business and go-to-market side, product-market fit and positioning, plus the agile machinery for steering delivery, worked in Notion, Trello, and FigJam.",
@@ -27231,6 +27391,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -27407,6 +27603,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -27489,42 +27701,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Law trained you to reason tightly, weigh competing interests, and manage stakeholders, all useful in product strategy and prioritization. Logical Thinking and Stakeholder Management transfer. What is new is the customer and market craft, product-market fit, go-to-market, and vision, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -29871,6 +30047,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -30047,6 +30259,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -30129,42 +30357,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "This role fits a marketing background closely. You are responsible for vision, strategy, go-to-market, priorities, and the roadmap, and you are accountable across delivery. Marketing gave you go-to-market sense, a feel for product-market fit, and business acumen, all central to product management. Go-to-Market Strategy, Product-Market Fit, and Strategic Thinking transfer directly. What is new is the delivery and agile craft, backlogs, requirements, and steering an iterative build, worked in Notion, Trello, and FigJam.",
@@ -32519,6 +32711,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -32695,6 +32923,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -32777,42 +33021,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Medical work gave you rigor, systems thinking, and steady judgment under real stakes, all useful in product bets and prioritization. Data Analysis and Systems Thinking transfer. What is new is the customer and market craft, product-market fit, go-to-market, and vision, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -35147,6 +35355,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -35323,6 +35567,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -35405,42 +35665,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. A mental health background gives you deep listening and a read on what people truly need, which ground product vision in real value. Your Written Communication transfers, and your understanding of people helps you decide what matters. What is new is the business and analytical craft, product-market fit and positioning, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -37767,6 +37991,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -37943,6 +38203,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -38025,42 +38301,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Nonprofit work taught you to set direction with limited resources and align people around a mission, both central to product vision and prioritization. Building Influence and Stakeholder Management transfer. What is new is the customer and market craft, product-market fit and go-to-market, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -40399,6 +40639,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -40575,6 +40851,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -40657,42 +40949,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Teaching gave you a gift for setting a direction, prioritizing what matters, and communicating a plan, all useful in steering a product. Presentation and Written Communication transfer. What is new is the business and market craft, product-market fit, positioning, and vision, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -43023,6 +43279,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -43199,6 +43491,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -43281,42 +43589,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Real estate gave you Customer Experience Strategy, business acumen, and a knack for aligning people to a decision, all useful in product management. Customer Experience Strategy and Business Acumen transfer. What is new is the analytical and market craft, product-market fit and positioning, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -45655,6 +45927,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -45831,6 +46139,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -45913,42 +46237,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Retail gave you Customer Experience Strategy, data sense, and business acumen, all useful in product bets and prioritization. Customer Experience Strategy, Data Analysis, and Business Acumen transfer. What is new is the market and analytical craft, product-market fit and go-to-market, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -48283,6 +48571,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -48459,6 +48783,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -48541,42 +48881,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "This role draws heavily on a sales background. You are responsible for vision, strategy, go-to-market, priorities, and the roadmap, and you are accountable across delivery. Sales gave you a read on customers, go-to-market sense, and a feel for product-market fit, all central to product management. Customer Experience Strategy, Product-Market Fit, and Business Acumen transfer. What is new is the delivery and agile craft, backlogs, requirements, and steering an iterative build, worked in Notion, Trello, and FigJam.",
@@ -50923,6 +51227,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -51099,6 +51439,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -51181,42 +51537,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Tourism gave you Customer Experience Strategy and a feel for what makes a whole journey work, both of which ground product vision. Customer Experience Strategy and Problem-Solving transfer. What is new is the business and market craft, product-market fit and go-to-market, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -53547,6 +53867,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -53723,6 +54079,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -53805,42 +54177,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Transportation and logistics taught you to plan complex flows, weigh priorities, and keep systems moving, all useful in steering a product. Data Analysis, Process Management, and Systems Thinking transfer. What is new is the customer and market craft, product-market fit and go-to-market, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -56183,6 +56519,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -56359,6 +56731,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -56441,42 +56829,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery, including the engineering you know well. A development background gives you a rare feel for what is feasible and how software ships, which grounds your accountability for delivery. Logical Thinking and Systems Thinking transfer. What is new is the business, customer, and market side, deciding what to build and why, plus product-market fit and go-to-market, worked in Notion, Trello, and FigJam.",
@@ -58863,6 +59215,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -59039,6 +59427,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -59121,42 +59525,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Project management gave you the agile rhythm, backlog and prioritization skills, and stakeholder sense, so steering delivery is familiar. Backlog Management, Prioritization, and Stakeholder Management transfer. What is new is the product and market side, vision, product-market fit, go-to-market, and positioning, the why and what rather than the how, worked in Notion, Trello, and FigJam.",
@@ -61511,6 +61879,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -61687,6 +62091,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -61769,42 +62189,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "This is a move within the same field, deepening what you already do. You are responsible for vision, strategy, go-to-market, priorities, and the roadmap, and you are accountable across the whole delivery. Vision Formation, Product-Market Fit, Backlog Management, and Go-to-Market Strategy already transfer, so the work is familiar. What this framework adds is breadth and rigor across the many hats, tightening the connections to research, design, engineering, and launch so the whole product adds up, worked in Notion, Trello, and FigJam.",
@@ -64175,6 +64559,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -64351,6 +64771,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -64433,42 +64869,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Program management gave you coordination at scale, agile fluency, and strong stakeholder skills, so steering delivery across teams is familiar. Prioritization, Process Management, and Strategic Thinking transfer. What is new is the product and market side, vision, product-market fit, and go-to-market, the why and what for one product, worked in Notion, Trello, and FigJam.",
@@ -66819,6 +67219,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -66995,6 +67431,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -67077,42 +67529,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery, including the design you know well. UX Design gave you a strong user focus and a feel for what makes a product work, which ground product vision. Design Thinking and Problem-Solving transfer. What is new is the business and market side, product-market fit, go-to-market, and positioning, plus the delivery and agile craft, worked in Notion, Trello, and FigJam.",
@@ -69491,6 +69907,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -69667,6 +70119,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -69749,42 +70217,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Film gave you a sense of vision, the ability to coordinate a large production, and comfort presenting, all useful in shaping and steering a product. Project Management and Presentation transfer. What is new is the business and market craft, product-market fit, positioning, and go-to-market, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -72123,6 +72555,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -72299,6 +72767,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -72381,42 +72865,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "In product management you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. Theatre gave you presence, an ability to coordinate a cast, and a feel for audience, all useful in aligning a team and reading what people want. Your Presentation skill transfers. What is new is the business, market, and analytical craft, product-market fit, positioning, and vision, plus the agile machinery for delivery, worked in Notion, Trello, and FigJam.",
@@ -74743,6 +75191,42 @@
         "label": "Project Goals Definition"
       },
       {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "acceptance-criteria",
+        "label": "Acceptance Criteria"
+      },
+      {
+        "slug": "competitive-analysis",
+        "label": "Competitive Analysis"
+      },
+      {
+        "slug": "prioritized-backlog-tasks",
+        "label": "Prioritized Backlog Tasks"
+      },
+      {
+        "slug": "roadmap",
+        "label": "Roadmap"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "refined-backlog",
+        "label": "Refined Backlog"
+      },
+      {
+        "slug": "sprint-plan",
+        "label": "Sprint Plan"
+      },
+      {
+        "slug": "sprint-goals",
+        "label": "Sprint Goals"
+      },
+      {
         "slug": "vision-boards",
         "label": "Vision Boards"
       },
@@ -74919,6 +75403,22 @@
         "label": "Customer Segmentation"
       },
       {
+        "slug": "mission-statement",
+        "label": "Mission Statement"
+      },
+      {
+        "slug": "vision-statement",
+        "label": "Vision Statement"
+      },
+      {
+        "slug": "organizational-values",
+        "label": "Organizational Values"
+      },
+      {
+        "slug": "commitment-statement",
+        "label": "Commitment Statement"
+      },
+      {
         "slug": "system-architecture-diagram",
         "label": "System Architecture Diagram"
       },
@@ -75001,42 +75501,6 @@
       {
         "slug": "team-charter",
         "label": "Team Charter"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "acceptance-criteria",
-        "label": "Acceptance Criteria"
-      },
-      {
-        "slug": "competitive-analysis",
-        "label": "Competitive Analysis"
-      },
-      {
-        "slug": "prioritized-backlog-tasks",
-        "label": "Prioritized Backlog Tasks"
-      },
-      {
-        "slug": "roadmap",
-        "label": "Roadmap"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "refined-backlog",
-        "label": "Refined Backlog"
-      },
-      {
-        "slug": "sprint-plan",
-        "label": "Sprint Plan"
-      },
-      {
-        "slug": "sprint-goals",
-        "label": "Sprint Goals"
       }
     ],
     "Summary of the Gaps": "As a product manager you are responsible for vision, strategy, priorities, and the roadmap, and you are accountable across delivery. UX Research gave you a deep understanding of users, which is the strongest grounding for a product vision that actually meets needs. Research Analysis and Problem-Solving transfer. What is new is the business and market side, product-market fit, go-to-market, and positioning, plus the agile machinery for steering delivery, worked in Notion, Trello, and FigJam.",

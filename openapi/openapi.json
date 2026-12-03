@@ -12878,6 +12878,42 @@
                         "label": "Project Goals Definition"
                       },
                       {
+                        "slug": "acceptance-criteria",
+                        "label": "Acceptance Criteria"
+                      },
+                      {
+                        "slug": "acceptance-criteria",
+                        "label": "Acceptance Criteria"
+                      },
+                      {
+                        "slug": "competitive-analysis",
+                        "label": "Competitive Analysis"
+                      },
+                      {
+                        "slug": "prioritized-backlog-tasks",
+                        "label": "Prioritized Backlog Tasks"
+                      },
+                      {
+                        "slug": "roadmap",
+                        "label": "Roadmap"
+                      },
+                      {
+                        "slug": "refined-backlog",
+                        "label": "Refined Backlog"
+                      },
+                      {
+                        "slug": "refined-backlog",
+                        "label": "Refined Backlog"
+                      },
+                      {
+                        "slug": "sprint-plan",
+                        "label": "Sprint Plan"
+                      },
+                      {
+                        "slug": "sprint-goals",
+                        "label": "Sprint Goals"
+                      },
+                      {
                         "slug": "vision-boards",
                         "label": "Vision Boards"
                       },
@@ -13054,6 +13090,22 @@
                         "label": "Customer Segmentation"
                       },
                       {
+                        "slug": "mission-statement",
+                        "label": "Mission Statement"
+                      },
+                      {
+                        "slug": "vision-statement",
+                        "label": "Vision Statement"
+                      },
+                      {
+                        "slug": "organizational-values",
+                        "label": "Organizational Values"
+                      },
+                      {
+                        "slug": "commitment-statement",
+                        "label": "Commitment Statement"
+                      },
+                      {
                         "slug": "system-architecture-diagram",
                         "label": "System Architecture Diagram"
                       },
@@ -13136,42 +13188,6 @@
                       {
                         "slug": "team-charter",
                         "label": "Team Charter"
-                      },
-                      {
-                        "slug": "acceptance-criteria",
-                        "label": "Acceptance Criteria"
-                      },
-                      {
-                        "slug": "acceptance-criteria",
-                        "label": "Acceptance Criteria"
-                      },
-                      {
-                        "slug": "competitive-analysis",
-                        "label": "Competitive Analysis"
-                      },
-                      {
-                        "slug": "prioritized-backlog-tasks",
-                        "label": "Prioritized Backlog Tasks"
-                      },
-                      {
-                        "slug": "roadmap",
-                        "label": "Roadmap"
-                      },
-                      {
-                        "slug": "refined-backlog",
-                        "label": "Refined Backlog"
-                      },
-                      {
-                        "slug": "refined-backlog",
-                        "label": "Refined Backlog"
-                      },
-                      {
-                        "slug": "sprint-plan",
-                        "label": "Sprint Plan"
-                      },
-                      {
-                        "slug": "sprint-goals",
-                        "label": "Sprint Goals"
                       }
                     ],
                     "Summary of the Gaps": "As a product manager you are responsible for product vision, strategy, priorities, and the roadmap, and you are accountable across the whole delivery, from requirements and design through QA and launch. Academia gave you deep analysis, the ability to frame big questions, and strong writing, which help you shape vision and reason about a market. Research Analysis and Problem-Solving transfer. What is new is the business and go-to-market side, product-market fit, positioning, and pricing, plus the agile machinery for steering delivery, worked in Notion, Trello, and FigJam.",
