@@ -1281,7 +1281,7 @@
         "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/tbgPzzJBz6SplLInfnOkJp1JJKs38UFM_8e3edb79cff34fae8c133ae16f2a2b0bab9bba6e6f28d9bed090e345af327108.png"
       }
     ],
-    "Milestone Order": "4",
+    "Milestone Order": "5",
     "Should Be Done Before": [
       {
         "slug": "implement",
@@ -2169,7 +2169,7 @@
         "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/tbgPzzJBz6SplLInfnOkJp1JJKs38UFM_8e3edb79cff34fae8c133ae16f2a2b0bab9bba6e6f28d9bed090e345af327108.png"
       }
     ],
-    "Milestone Order": "3",
+    "Milestone Order": "4",
     "Should Be Done Before": [
       {
         "slug": "requirements",
@@ -4363,8 +4363,8 @@
     "Milestone Order": "3",
     "Should Be Done Before": [
       {
-        "slug": "requirements",
-        "label": "Requirements"
+        "slug": "scope",
+        "label": "Scope"
       }
     ],
     "Should Be Done After": [
@@ -5654,8 +5654,8 @@
     "Milestone Order": "1",
     "Should Be Done Before": [
       {
-        "slug": "all-milestones",
-        "label": "All Milestones"
+        "slug": "continuous-discovery",
+        "label": "Continuous Discovery"
       }
     ],
     "All Deliverables In the Milestone": [
@@ -6436,12 +6436,6 @@
       }
     ],
     "Milestone Order": "0",
-    "Should Be Done After": [
-      {
-        "slug": "intake",
-        "label": "Intake"
-      }
-    ],
     "All Deliverables In the Milestone": [
       {
         "slug": "marketing-plan",
