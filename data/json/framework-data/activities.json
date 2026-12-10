@@ -7809,16 +7809,6 @@
         "label": "Research Analysis"
       }
     ],
-    "UNIQUE AUTOMATED Milestones": [
-      {
-        "slug": "continuous-discovery",
-        "label": "Continuous Discovery"
-      },
-      {
-        "slug": "acceptance-testing",
-        "label": "Acceptance Testing"
-      }
-    ],
     "Duty Who Owns the Activity": [
       {
         "slug": "ux-user-experience-research",
@@ -10599,16 +10589,6 @@
       {
         "slug": "research-analysis",
         "label": "Research Analysis"
-      }
-    ],
-    "UNIQUE AUTOMATED Milestones": [
-      {
-        "slug": "continuous-discovery",
-        "label": "Continuous Discovery"
-      },
-      {
-        "slug": "acceptance-testing",
-        "label": "Acceptance Testing"
       }
     ],
     "Duty Who Owns the Activity": [
@@ -23413,6 +23393,12 @@
       {
         "slug": "strategy-definition",
         "label": "Strategy Definition"
+      }
+    ],
+    "UNIQUE AUTOMATED Milestones": [
+      {
+        "slug": "implement",
+        "label": "Implement"
       }
     ],
     "Duty Who Owns the Activity": [

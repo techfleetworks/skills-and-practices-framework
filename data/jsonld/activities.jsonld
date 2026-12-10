@@ -7907,16 +7907,6 @@
           "label": "Research Analysis"
         }
       ],
-      "UNIQUE AUTOMATED Milestones": [
-        {
-          "id": "spf:continuous-discovery",
-          "label": "Continuous Discovery"
-        },
-        {
-          "id": "spf:acceptance-testing",
-          "label": "Acceptance Testing"
-        }
-      ],
       "Duty Who Owns the Activity": [
         {
           "id": "spf:ux-user-experience-research",
@@ -10733,16 +10723,6 @@
         {
           "id": "spf:research-analysis",
           "label": "Research Analysis"
-        }
-      ],
-      "UNIQUE AUTOMATED Milestones": [
-        {
-          "id": "spf:continuous-discovery",
-          "label": "Continuous Discovery"
-        },
-        {
-          "id": "spf:acceptance-testing",
-          "label": "Acceptance Testing"
         }
       ],
       "Duty Who Owns the Activity": [
@@ -23715,6 +23695,12 @@
         {
           "id": "spf:strategy-definition",
           "label": "Strategy Definition"
+        }
+      ],
+      "UNIQUE AUTOMATED Milestones": [
+        {
+          "id": "spf:implement",
+          "label": "Implement"
         }
       ],
       "Duty Who Owns the Activity": [

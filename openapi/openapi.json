@@ -6192,10 +6192,6 @@
                         "label": "Secondary Research"
                       },
                       {
-                        "slug": "card-sorting",
-                        "label": "Card Sorting "
-                      },
-                      {
                         "slug": "interviewing",
                         "label": "Interviewing"
                       },
@@ -6226,10 +6222,6 @@
                       {
                         "slug": "usability-testing",
                         "label": "Usability Testing"
-                      },
-                      {
-                        "slug": "prototype-concept-testing",
-                        "label": "Prototype Concept Testing "
                       },
                       {
                         "slug": "market-research",

@@ -38116,16 +38116,6 @@
             "label": "Research Analysis"
           }
         ],
-        "UNIQUE AUTOMATED Milestones": [
-          {
-            "slug": "continuous-discovery",
-            "label": "Continuous Discovery"
-          },
-          {
-            "slug": "acceptance-testing",
-            "label": "Acceptance Testing"
-          }
-        ],
         "Duty Who Owns the Activity": [
           {
             "slug": "ux-user-experience-research",
@@ -40906,16 +40896,6 @@
           {
             "slug": "research-analysis",
             "label": "Research Analysis"
-          }
-        ],
-        "UNIQUE AUTOMATED Milestones": [
-          {
-            "slug": "continuous-discovery",
-            "label": "Continuous Discovery"
-          },
-          {
-            "slug": "acceptance-testing",
-            "label": "Acceptance Testing"
           }
         ],
         "Duty Who Owns the Activity": [
@@ -53720,6 +53700,12 @@
           {
             "slug": "strategy-definition",
             "label": "Strategy Definition"
+          }
+        ],
+        "UNIQUE AUTOMATED Milestones": [
+          {
+            "slug": "implement",
+            "label": "Implement"
           }
         ],
         "Duty Who Owns the Activity": [
@@ -106923,10 +106909,6 @@
             "label": "Secondary Research"
           },
           {
-            "slug": "card-sorting",
-            "label": "Card Sorting "
-          },
-          {
             "slug": "interviewing",
             "label": "Interviewing"
           },
@@ -106957,10 +106939,6 @@
           {
             "slug": "usability-testing",
             "label": "Usability Testing"
-          },
-          {
-            "slug": "prototype-concept-testing",
-            "label": "Prototype Concept Testing "
           },
           {
             "slug": "market-research",
@@ -109432,6 +109410,10 @@
             "label": "Search Engine Optimization (SEO) Design"
           },
           {
+            "slug": "rapid-ideation",
+            "label": "Rapid Ideation"
+          },
+          {
             "slug": "measuring-accessibility",
             "label": "Measuring Accessibility"
           },
@@ -111415,10 +111397,6 @@
             "label": "Secondary Research"
           },
           {
-            "slug": "card-sorting",
-            "label": "Card Sorting "
-          },
-          {
             "slug": "surveys",
             "label": "Surveys"
           },
@@ -111429,10 +111407,6 @@
           {
             "slug": "usability-testing",
             "label": "Usability Testing"
-          },
-          {
-            "slug": "prototype-concept-testing",
-            "label": "Prototype Concept Testing "
           },
           {
             "slug": "qa-testing",

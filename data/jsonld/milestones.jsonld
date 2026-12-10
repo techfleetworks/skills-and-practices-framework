@@ -1086,10 +1086,6 @@
           "label": "Secondary Research"
         },
         {
-          "id": "spf:card-sorting",
-          "label": "Card Sorting "
-        },
-        {
           "id": "spf:interviewing",
           "label": "Interviewing"
         },
@@ -1120,10 +1116,6 @@
         {
           "id": "spf:usability-testing",
           "label": "Usability Testing"
-        },
-        {
-          "id": "spf:prototype-concept-testing",
-          "label": "Prototype Concept Testing "
         },
         {
           "id": "spf:market-research",
@@ -3607,6 +3599,10 @@
           "label": "Search Engine Optimization (SEO) Design"
         },
         {
+          "id": "spf:rapid-ideation",
+          "label": "Rapid Ideation"
+        },
+        {
           "id": "spf:measuring-accessibility",
           "label": "Measuring Accessibility"
         },
@@ -5602,10 +5598,6 @@
           "label": "Secondary Research"
         },
         {
-          "id": "spf:card-sorting",
-          "label": "Card Sorting "
-        },
-        {
           "id": "spf:surveys",
           "label": "Surveys"
         },
@@ -5616,10 +5608,6 @@
         {
           "id": "spf:usability-testing",
           "label": "Usability Testing"
-        },
-        {
-          "id": "spf:prototype-concept-testing",
-          "label": "Prototype Concept Testing "
         },
         {
           "id": "spf:qa-testing",
